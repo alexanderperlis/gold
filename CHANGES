@@ -1,5 +1,10 @@
 Gold changes since beta release 2.0.b1.0:
 
+Future release (work-in-progress)
+
+  - Builds userguide.pdf correctly on Debian-based and RHEL-based systems.
+  - Corrections to installation instructions.
+
 Release 2.0.0.9 (unofficial)
 
   - Replace old suidperl dependence with a suid C wrapper.

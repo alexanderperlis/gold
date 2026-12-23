@@ -176,7 +176,8 @@ man: $(MANS)
 pdf: doc/userguide.pdf
 
 doc/userguide.pdf: $(SGML)
-	cd doc && db2pdf userguide.sgml
+	@#cd doc && db2pdf userguide.sgml  # db2pdf missing from RHEL docbook-utils
+	dblatex -F sgml doc/userguide.sgml -o $@
 
 test:
 
